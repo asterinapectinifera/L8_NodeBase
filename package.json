@@ -1,0 +1,20 @@
+{
+  "name": "nodejs-lab",
+  "version": "1.0.0",
+  "description": "Лабораторная работа по Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node -r dotenv/config index.js dotenv_config_path=.env.development",
+    "build": "node -r dotenv/config index.js dotenv_config_path=.env.production",
+    "deploy": "node -r dotenv/config index.js dotenv_config_path=.env.domain",
+    "dev": "nodemon -r dotenv/config index.js dotenv_config_path=.env.development",
+    "use": "node use.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.3",
+    "bcrypt": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}
